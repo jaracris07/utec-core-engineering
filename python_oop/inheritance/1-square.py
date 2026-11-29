@@ -8,7 +8,8 @@ class Square(Rectangle):
     """Representa un cuadrado heredando de Rectangle."""
 
     def __init__(self, size):
-        """Inicializa el cuadrado validando size como ancho y alto."""
+        """Inicializa el cuadrado validando size."""
+        self.integer_validator("size", size)
         super().__init__(size, size)
         self.__size = size
 
